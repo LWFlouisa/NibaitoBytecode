@@ -20,3 +20,15 @@ ka
 pstack
 cstack
 ~~~
+
+## Changes In Function Names
+Note that I've updated the function names to better reflect the lisp language:
+
+~~~
+ienc     - Depreicates and replaces istack
+ienclg   - Adds an extra function that puts rather than print.
+iccran   - Clears the integer stack.
+senc     - Deprecates and replaces pstack.
+senclg   - Adds an extra function that puts rather than print. 
+sccran   - Clears the string stack.
+~~~
